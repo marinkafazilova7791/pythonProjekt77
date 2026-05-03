@@ -16,9 +16,9 @@ list_dict = [
 
 print(filter_by_state(list_dict, 'CANCELED'))
 
-def sort_by_date(list_dict, reverse='False'):
-    sort_date = list_dict.sorted((list_dict, key=lambda x: x['date'], reverse=sort_date))
+
+def sort_by_date(list_dict, reverse=False):
+    sort_date = sorted(list_dict, key=lambda x: x['date'], reverse=reverse)
     return sort_date
-print(sort_by_date(list_dict,))
 
 #sorted(students, key=lambda student: student['score'])
